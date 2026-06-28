@@ -30,10 +30,10 @@ npm run dev
 # Собрать для продакшена
 npm run build
 
-# Запустить dev server
+# Запустить dev server на http://localhost:8787/
 npm start
 
-# Запустить Codex app-server на localhost:8787
+# Запустить Codex app-server на localhost:8788
 npm run codex:app-server
 
 # Подключить Codex TUI к локальному app-server
@@ -48,7 +48,7 @@ npm run codex:remote
 npm run codex:app-server
 ```
 
-Сервер будет слушать `ws://localhost:8787`. Чтобы подключить интерактивный Codex TUI к этому локальному серверу, используйте:
+Сервер будет слушать `ws://localhost:8788`. Чтобы подключить интерактивный Codex TUI к этому локальному серверу, используйте:
 
 ```bash
 npm run codex:remote
