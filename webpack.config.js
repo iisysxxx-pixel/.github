@@ -25,7 +25,7 @@ module.exports = {
     ]
   },
   devServer: {
-    static: './dist',
+    static: '.',
     hot: true,
     port: 3000
   },
