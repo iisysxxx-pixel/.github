@@ -3,7 +3,13 @@
 :root {
   --color-brand-primary: #0969da;
   --color-brand-secondary: #6e40aa;
-  --custom-border-radius: 8px;
+  --custom-border-radius: 14px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-canvas-subtle);
 }
 
 /* Переопределяем некоторые переменные Primer */
@@ -21,7 +27,7 @@
 .custom-heading {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
   color: var(--color-brand-primary);
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 12px;
 }
 
@@ -30,10 +36,97 @@
   background: var(--color-canvas-default);
   border: 1px solid var(--color-border-default);
   border-radius: var(--custom-border-radius);
-  padding: 16px;
-  transition: border-color 0.2s ease;
+  padding: 24px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .custom-card:hover {
   border-color: var(--color-border-emphasis);
+  box-shadow: 0 12px 28px rgba(31, 35, 40, 0.08);
+}
+
+.project-shell {
+  min-height: 100vh;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.hero-card {
+  background:
+    radial-gradient(circle at top right, rgba(110, 64, 170, 0.2), transparent 32%),
+    linear-gradient(135deg, rgba(9, 105, 218, 0.14), rgba(110, 64, 170, 0.12));
+}
+
+.gui-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 360px) 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.form-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.settings-panel,
+.preview-panel {
+  min-height: 320px;
+}
+
+.preview-header {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.stat-card {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--color-border-muted);
+  border-radius: 12px;
+  background: var(--color-canvas-subtle);
+}
+
+.stat-value {
+  color: var(--color-fg-default);
+  font-size: 28px;
+  line-height: 1;
+}
+
+.activity-list {
+  display: grid;
+  gap: 12px;
+}
+
+.activity-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--color-canvas-subtle);
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--color-success-fg);
+  box-shadow: 0 0 0 4px rgba(31, 136, 61, 0.16);
+}
+
+@media (max-width: 800px) {
+  .gui-layout,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
 }
