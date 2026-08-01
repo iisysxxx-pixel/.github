@@ -1,0 +1,48 @@
+{
+  "name": "codex-security",
+  "version": "0.1.0",
+  "description": "Codex Security plugin scaffold for project security review workflows.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "[TODO: https://docs.example.com/plugin]",
+  "repository": "[TODO: https://github.com/author/plugin]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "security",
+    "codex"
+  ],
+  "skills": "[TODO: ./skills/]",
+  "hooks": "[TODO: ./hooks.json]",
+  "mcpServers": "[TODO: ./.mcp.json]",
+  "apps": "[TODO: ./.app.json]",
+  "interface": {
+    "displayName": "Codex Security",
+    "shortDescription": "Security-focused Codex plugin scaffold.",
+    "longDescription": "Adds a repo-local Codex Security plugin entry that can be completed with security scanning, review, and remediation workflows for this project.",
+    "developerName": "[TODO: OpenAI]",
+    "category": "Security",
+    "capabilities": [
+      "Security",
+      "Review"
+    ],
+    "websiteURL": "[TODO: https://openai.com/]",
+    "privacyPolicyURL": "[TODO: https://openai.com/policies/row-privacy-policy/]",
+    "termsOfServiceURL": "[TODO: https://openai.com/policies/row-terms-of-use/]",
+    "defaultPrompt": [
+      "Review this project for security risks.",
+      "Suggest remediation steps for vulnerable code paths.",
+      "Summarize security-sensitive changes in this branch."
+    ],
+    "brandColor": "[TODO: #3B82F6]",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}

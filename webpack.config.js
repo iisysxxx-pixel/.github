@@ -5,6 +5,7 @@ module.exports = {
   output: {
     filename: 'bundle.js',
     path: path.resolve(__dirname, 'dist'),
+    publicPath: '/dist/',
   },
   module: {
     rules: [
@@ -25,9 +26,12 @@ module.exports = {
     ]
   },
   devServer: {
-    static: './dist',
+    static: {
+      directory: __dirname,
+    },
+    host: '0.0.0.0',
     hot: true,
-    port: 3000
+    port: 8787
   },
   resolve: {
     extensions: ['.js', '.jsx']

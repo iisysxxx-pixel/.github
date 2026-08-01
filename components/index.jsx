@@ -1,6 +1,7 @@
-import '@primer/css';
+import '@primer/css/dist/primer.css';
 import { Button, Box, Text } from '@primer/react';
 import React from 'react';
+import { createRoot } from 'react-dom/client';
 import '../styles/primer/custom.css';
 
 export default function App() {
@@ -29,4 +30,10 @@ export default function App() {
       </Box>
     </Box>
   );
+}
+
+const rootElement = document.getElementById('root');
+
+if (rootElement) {
+  createRoot(rootElement).render(<App />);
 }

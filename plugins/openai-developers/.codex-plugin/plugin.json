@@ -1,0 +1,48 @@
+{
+  "name": "openai-developers",
+  "version": "0.1.0",
+  "description": "OpenAI Developers plugin scaffold for API, docs, and developer workflow assistance.",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://github.com/author]"
+  },
+  "homepage": "[TODO: https://docs.example.com/plugin]",
+  "repository": "[TODO: https://github.com/author/plugin]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "openai",
+    "developers"
+  ],
+  "skills": "[TODO: ./skills/]",
+  "hooks": "[TODO: ./hooks.json]",
+  "mcpServers": "[TODO: ./.mcp.json]",
+  "apps": "[TODO: ./.app.json]",
+  "interface": {
+    "displayName": "OpenAI Developers",
+    "shortDescription": "Developer-focused OpenAI plugin scaffold.",
+    "longDescription": "Adds a repo-local OpenAI Developers plugin entry that can be completed with workflows for OpenAI API development, documentation lookup, implementation guidance, and integration reviews.",
+    "developerName": "[TODO: OpenAI]",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Developer Tools",
+      "Documentation"
+    ],
+    "websiteURL": "[TODO: https://openai.com/]",
+    "privacyPolicyURL": "[TODO: https://openai.com/policies/row-privacy-policy/]",
+    "termsOfServiceURL": "[TODO: https://openai.com/policies/row-terms-of-use/]",
+    "defaultPrompt": [
+      "Help me build an OpenAI API integration.",
+      "Review this OpenAI API implementation for correctness.",
+      "Find the relevant OpenAI developer guidance for this task."
+    ],
+    "brandColor": "[TODO: #3B82F6]",
+    "composerIcon": "[TODO: ./assets/icon.png]",
+    "logo": "[TODO: ./assets/logo.png]",
+    "screenshots": [
+      "[TODO: ./assets/screenshot1.png]",
+      "[TODO: ./assets/screenshot2.png]",
+      "[TODO: ./assets/screenshot3.png]"
+    ]
+  }
+}

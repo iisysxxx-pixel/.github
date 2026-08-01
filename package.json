@@ -6,7 +6,10 @@
   "scripts": {
     "start": "webpack serve --mode development",
     "build": "webpack --mode production",
-    "dev": "webpack --mode development --watch"
+    "dev": "webpack --mode development --watch",
+    "codex:app-server": "codex app-server --listen ws://localhost:8788",
+    "codex:remote": "codex --remote ws://localhost:8788",
+    "openai:check": "node scripts/check-openai-api.mjs"
   },
   "keywords": ["primer", "github", "design-system"],
   "author": "iisysxxx-pixel",
