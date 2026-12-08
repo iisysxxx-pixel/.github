@@ -12,7 +12,7 @@
   "author": "iisysxxx-pixel",
   "license": "MIT",
   "dependencies": {
-    "@primer/react": "^36.0.0",
+    "@primer/react": "^37.0.0",
     "@primer/css": "^21.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
@@ -25,6 +25,6 @@
     "style-loader": "^3.3.3",
     "webpack": "^5.89.0",
     "webpack-cli": "^5.1.0",
-    "webpack-dev-server": "^4.15.0"
+    "webpack-dev-server": "^6.0.0"
   }
 }
